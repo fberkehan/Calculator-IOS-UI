@@ -1,13 +1,35 @@
 # Calculator-IOS-UI
- Html and css used for this project
- 
-![hesapMakinesi](https://user-images.githubusercontent.com/83727951/193358862-7053affe-df9b-407b-8a63-07bc51fd8875.PNG)
 
+A browser-based calculator styled after the iOS calculator and shown inside an iPhone frame.
 
-New
+## Overview
 
-![new](https://user-images.githubusercontent.com/83727951/193364468-a0456c1e-7673-419a-8261-7874ca8e4f20.PNG)
+A static page built with HTML, CSS and JavaScript. The calculator buttons mimic the iOS layout (grey function keys, orange operator keys) and are rendered over an SVG iPhone outline.
 
-New
+## Features
 
-![new2](https://user-images.githubusercontent.com/83727951/193367211-e7288a57-babd-4d9a-ae10-218860c81554.PNG)
+- iOS-style keypad with digits, decimal point, AC, sign toggle, percent, divide, multiply, subtract, add and equals.
+- Display area showing the current input and result.
+- iPhone frame drawn with an SVG image.
+
+## Tech stack
+
+- HTML, CSS, vanilla JavaScript
+
+## Getting started
+
+Open `index.html` in a browser. No build step or server is needed. One icon is loaded from an external CDN, so an internet connection is needed for it to appear.
+
+## Project structure
+
+```
+index.html   Markup
+main.css     Styling
+main.js      Calculator logic
+iphone.svg   Phone frame
+barkod.png   Decorative image
+```
+
+## Notes
+
+This is an early project from 2022-2023, kept here for reference. The logic in `main.js` contains several experimental versions of the same functions and uses `eval`, so it is not a reference implementation.
